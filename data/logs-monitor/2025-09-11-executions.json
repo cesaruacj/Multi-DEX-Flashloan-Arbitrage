@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2025-09-11T00:44:48.524Z",
+    "opportunity": {
+      "pair": "USDT/WBTC",
+      "buyDex": "uniswap_v3",
+      "sellDex": "uniswap-v4-ethereum",
+      "profitPercent": 0.6022834747908984,
+      "netProfitUSD": 267.2032068978168
+    },
+    "success": true,
+    "txHash": "0xae1fbf4f47f583267e3bdc304c1e536fa0d27f509a67401ce5c0d9a0d1dba272"
+  },
+  {
+    "timestamp": "2025-09-11T00:52:05.951Z",
+    "opportunity": {
+      "pair": "USDT/WBTC",
+      "buyDex": "uniswap_v3",
+      "sellDex": "uniswap-v4-ethereum",
+      "profitPercent": 0.6022834747908984,
+      "netProfitUSD": 268.0072094278239
+    },
+    "success": true,
+    "txHash": "0x6362a714ff9387fdfae314a27baedf6c6c63bff9567e237d3bde41be8dfd9e88"
+  }
+]

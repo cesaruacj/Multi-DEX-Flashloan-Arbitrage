@@ -1,0 +1,14 @@
+[
+  {
+    "timestamp": "2025-09-17T21:25:08.847Z",
+    "opportunity": {
+      "pair": "USDC/WBTC",
+      "buyDex": "uniswap-v4-ethereum",
+      "sellDex": "uniswap_v3",
+      "profitPercent": 0.5844555052655123,
+      "netProfitUSD": 33.634116486328324
+    },
+    "success": false,
+    "error": "Error: Transaction reverted: function selector was not recognized and there's no fallback function"
+  }
+]
